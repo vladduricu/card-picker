@@ -1,0 +1,546 @@
+{
+  "outfits": [
+    {
+      "id": "outfit_pieces_01",
+      "mode": "pieces",
+      "label": "Power Office Look",
+      "pieces": [
+        "top_01",
+        "bottom_01",
+        "shoes_01"
+      ],
+      "attributes": {
+        "occasion": "office",
+        "season": "autumn",
+        "vibe": "chic"
+      },
+      "description": "Walk into the room and own it. This polished combination whispers authority without saying a word — the kind of outfit that makes people take notes before you've even spoken.",
+      "feeling": "Confident & In Control",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_02",
+      "mode": "pieces",
+      "label": "Bold Office Statement",
+      "pieces": [
+        "top_06",
+        "bottom_09",
+        "shoes_11"
+      ],
+      "attributes": {
+        "occasion": "office",
+        "season": "winter",
+        "vibe": "bold"
+      },
+      "description": "You're not here to blend in. Sharp lines, bold choices — this look tells the room you've already decided you're the most interesting person in it.",
+      "feeling": "Powerful & Unforgettable",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_03",
+      "mode": "pieces",
+      "label": "Spring Office Refresh",
+      "pieces": [
+        "top_15",
+        "bottom_01",
+        "shoes_07"
+      ],
+      "attributes": {
+        "occasion": "office",
+        "season": "spring",
+        "vibe": "chic"
+      },
+      "description": "Light, fresh, and effortlessly put-together. The first warm days of spring deserve an outfit that feels as optimistic as the season itself.",
+      "feeling": "Fresh & Polished",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_04",
+      "mode": "pieces",
+      "label": "School Day Cute",
+      "pieces": [
+        "top_02",
+        "bottom_02",
+        "shoes_05"
+      ],
+      "attributes": {
+        "occasion": "school girl",
+        "season": "spring",
+        "vibe": "playful"
+      },
+      "description": "Cute, breezy, and ready for anything the day throws at you. This look carries a certain lightness — like you're always just about to laugh at something.",
+      "feeling": "Carefree & Adorable",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_05",
+      "mode": "pieces",
+      "label": "Preppy School Look",
+      "pieces": [
+        "top_15",
+        "bottom_02",
+        "shoes_12"
+      ],
+      "attributes": {
+        "occasion": "school girl",
+        "season": "autumn",
+        "vibe": "chic"
+      },
+      "description": "Crisp, put-together, and quietly stylish. The kind of outfit that makes it look like you woke up knowing exactly what to wear.",
+      "feeling": "Smart & Effortlessly Stylish",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_06",
+      "mode": "pieces",
+      "label": "Cozy School Vibes",
+      "pieces": [
+        "top_11",
+        "bottom_02",
+        "shoes_12"
+      ],
+      "attributes": {
+        "occasion": "school girl",
+        "season": "autumn",
+        "vibe": "cozy"
+      },
+      "description": "Warm flannel meets playful skirt — cosy enough for a crisp autumn walk, cute enough to turn heads between classes.",
+      "feeling": "Warm & Charming",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_07",
+      "mode": "pieces",
+      "label": "Summer Casual Chill",
+      "pieces": [
+        "top_02",
+        "bottom_03",
+        "shoes_02"
+      ],
+      "attributes": {
+        "occasion": "casual",
+        "season": "summer",
+        "vibe": "cozy"
+      },
+      "description": "No agenda, no rush. Just sun on your skin and comfortable clothes that feel like a deep breath. Today is yours.",
+      "feeling": "Relaxed & Free",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_08",
+      "mode": "pieces",
+      "label": "Autumn Casual Stroll",
+      "pieces": [
+        "top_08",
+        "bottom_03",
+        "shoes_09"
+      ],
+      "attributes": {
+        "occasion": "casual",
+        "season": "autumn",
+        "vibe": "playful"
+      },
+      "description": "Kicking leaves and sipping something warm. This look is made for golden hour walks and spontaneous little adventures.",
+      "feeling": "Playful & Grounded",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_09",
+      "mode": "pieces",
+      "label": "Winter Knit Day",
+      "pieces": [
+        "top_05",
+        "bottom_11",
+        "shoes_09"
+      ],
+      "attributes": {
+        "occasion": "casual",
+        "season": "winter",
+        "vibe": "cozy"
+      },
+      "description": "Wrapped up, warm, and perfectly content. When the world outside is cold, this outfit is a soft reminder that comfort is a form of self-love.",
+      "feeling": "Snug & Content",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_10",
+      "mode": "pieces",
+      "label": "Night Out Glam",
+      "pieces": [
+        "top_04",
+        "bottom_08",
+        "shoes_03"
+      ],
+      "attributes": {
+        "occasion": "night out",
+        "season": "autumn",
+        "vibe": "bold"
+      },
+      "description": "The night is waiting and you are ready. Sequins catch the light, heels click on the pavement — you are exactly where you are supposed to be.",
+      "feeling": "Unstoppable & Radiant",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_11",
+      "mode": "pieces",
+      "label": "Winter Night Elegance",
+      "pieces": [
+        "top_10",
+        "bottom_08",
+        "shoes_08"
+      ],
+      "attributes": {
+        "occasion": "night out",
+        "season": "winter",
+        "vibe": "elegant"
+      },
+      "description": "Velvet and sharp heels against a cold winter night — there is something cinematic about this look. Like you just stepped out of a story worth telling.",
+      "feeling": "Mysterious & Sophisticated",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_12",
+      "mode": "pieces",
+      "label": "Summer Night Siren",
+      "pieces": [
+        "top_12",
+        "bottom_08",
+        "shoes_03"
+      ],
+      "attributes": {
+        "occasion": "night out",
+        "season": "summer",
+        "vibe": "bold"
+      },
+      "description": "Hot night, cool confidence. Lace and leather say everything you don't need to — you'll have everyone's attention and you know it.",
+      "feeling": "Fierce & Magnetic",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_13",
+      "mode": "pieces",
+      "label": "Cozy Bedtime Vibes",
+      "pieces": [
+        "top_05",
+        "bottom_07",
+        "shoes_04"
+      ],
+      "attributes": {
+        "occasion": "night sleep",
+        "season": "winter",
+        "vibe": "cozy"
+      },
+      "description": "The softest version of yourself. Fuzzy slippers, a warm knit — tonight you are doing absolutely nothing, and it is glorious.",
+      "feeling": "Peaceful & Pampered",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_14",
+      "mode": "pieces",
+      "label": "Warm Winter PJs",
+      "pieces": [
+        "top_13",
+        "bottom_07",
+        "shoes_04"
+      ],
+      "attributes": {
+        "occasion": "night sleep",
+        "season": "winter",
+        "vibe": "cozy"
+      },
+      "description": "Thermal warmth from head to toe. This is the outfit you put on when the day is done, the candle is lit, and the only plan is rest.",
+      "feeling": "Safe & Utterly Cosy",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_15",
+      "mode": "pieces",
+      "label": "Spring Date Elegance",
+      "pieces": [
+        "top_07",
+        "bottom_04",
+        "shoes_07"
+      ],
+      "attributes": {
+        "occasion": "date night",
+        "season": "spring",
+        "vibe": "elegant"
+      },
+      "description": "Soft ruffles, satin, and a little flutter of butterflies. You look like a spring evening — gentle, beautiful, and full of possibility.",
+      "feeling": "Romantic & Luminous",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_16",
+      "mode": "pieces",
+      "label": "Bold Date Look",
+      "pieces": [
+        "top_12",
+        "bottom_10",
+        "shoes_08"
+      ],
+      "attributes": {
+        "occasion": "date night",
+        "season": "autumn",
+        "vibe": "bold"
+      },
+      "description": "You're not leaving anything to imagination — and why would you? This look is a statement of intention. Confident, daring, and completely you.",
+      "feeling": "Daring & Irresistible",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_17",
+      "mode": "pieces",
+      "label": "Beach Day Fun",
+      "pieces": [
+        "top_03",
+        "bottom_06",
+        "shoes_10"
+      ],
+      "attributes": {
+        "occasion": "beach",
+        "season": "summer",
+        "vibe": "playful"
+      },
+      "description": "Salt in the air, sand between your toes. This look is made for ice cream, laughter, and losing track of time.",
+      "feeling": "Joyful & Sun-Kissed",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_18",
+      "mode": "pieces",
+      "label": "Gym Ready",
+      "pieces": [
+        "top_09",
+        "bottom_05",
+        "shoes_06"
+      ],
+      "attributes": {
+        "occasion": "workout",
+        "season": "summer",
+        "vibe": "sporty"
+      },
+      "description": "Set the intention, show up, do the work. This outfit is your armour for the session — functional, focused, and ready to move.",
+      "feeling": "Energised & Driven",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_19",
+      "mode": "pieces",
+      "label": "Autumn Workout",
+      "pieces": [
+        "top_14",
+        "bottom_05",
+        "shoes_02"
+      ],
+      "attributes": {
+        "occasion": "workout",
+        "season": "autumn",
+        "vibe": "sporty"
+      },
+      "description": "Cool air, warm muscles, cropped hoodie. There is something satisfying about moving through an autumn day feeling strong.",
+      "feeling": "Strong & Motivated",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_pieces_20",
+      "mode": "pieces",
+      "label": "Summer Spin Class",
+      "pieces": [
+        "top_09",
+        "bottom_12",
+        "shoes_06"
+      ],
+      "attributes": {
+        "occasion": "workout",
+        "season": "summer",
+        "vibe": "sporty"
+      },
+      "description": "Lightweight, breathable, built for speed. The playlist is ready, the bike is set — nothing is in your way today.",
+      "feeling": "Powerful & Unstoppable",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_01",
+      "mode": "outfit",
+      "label": "Classic Office Sheath Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "office",
+        "season": "spring",
+        "vibe": "chic"
+      },
+      "description": "Timeless lines, quiet confidence. This dress does the talking before you even open your mouth — and it says all the right things.",
+      "feeling": "Poised & Professional",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_02",
+      "mode": "outfit",
+      "label": "Winter Power Suit",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "office",
+        "season": "winter",
+        "vibe": "bold"
+      },
+      "description": "Sharp shoulders, sharp mind. On days when you need to feel like the room shifts when you walk in — this is the one.",
+      "feeling": "Commanding & Bold",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_03",
+      "mode": "outfit",
+      "label": "Little Black Night Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "night out",
+        "season": "autumn",
+        "vibe": "bold"
+      },
+      "description": "Classic for a reason. The little black dress never tries too hard — it just works, every single time, on every kind of night.",
+      "feeling": "Timeless & Effortlessly Cool",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_04",
+      "mode": "outfit",
+      "label": "Sparkle Party Mini",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "night out",
+        "season": "winter",
+        "vibe": "bold"
+      },
+      "description": "You are the party. Sequins were made for nights like this — catch every light, turn every head, remember every moment.",
+      "feeling": "Festive & Electrifying",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_05",
+      "mode": "outfit",
+      "label": "Velvet Evening Gown",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "night out",
+        "season": "winter",
+        "vibe": "elegant"
+      },
+      "description": "Velvet in winter is a whole mood. Rich, deep, and impossibly glamorous — wear this when the occasion deserves to become a memory.",
+      "feeling": "Regal & Breathtaking",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_06",
+      "mode": "outfit",
+      "label": "Floral Summer Sundress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "casual",
+        "season": "summer",
+        "vibe": "playful"
+      },
+      "description": "A sundress in summer is pure happiness with a hemline. Flowers, warmth, and the feeling that today is going to be a good one.",
+      "feeling": "Light & Blissfully Happy",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_07",
+      "mode": "outfit",
+      "label": "Linen Beach Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "beach",
+        "season": "summer",
+        "vibe": "cozy"
+      },
+      "description": "Effortless. Breezy. The kind of dress you throw on over a swimsuit and somehow look perfectly put together without even trying.",
+      "feeling": "Easy & Sun-Drenched",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_08",
+      "mode": "outfit",
+      "label": "Silk Slip Date Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "date night",
+        "season": "spring",
+        "vibe": "elegant"
+      },
+      "description": "Silk slips are built on confidence. Simple, sensual, and quietly stunning — this dress trusts you to carry it, and you will.",
+      "feeling": "Romantic & Quietly Stunning",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_09",
+      "mode": "outfit",
+      "label": "Bold Date Night Wrap Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "date night",
+        "season": "summer",
+        "vibe": "bold"
+      },
+      "description": "A wrap dress on a summer date is a whole chapter of a very good book. It moves with you, flatters everything, and says you know exactly who you are.",
+      "feeling": "Confident & Utterly Feminine",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_10",
+      "mode": "outfit",
+      "label": "Cosy Pyjama Set",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "night sleep",
+        "season": "winter",
+        "vibe": "cozy"
+      },
+      "description": "Permission granted to do nothing. Flannel, softness, and warmth — tonight's uniform for rest, good TV, and being completely at ease.",
+      "feeling": "Blissfully Unbothered",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_11",
+      "mode": "outfit",
+      "label": "Satin Sleep Set",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "night sleep",
+        "season": "summer",
+        "vibe": "elegant"
+      },
+      "description": "Sleeping beautifully is an art form. Cool satin against warm skin — luxurious even at rest, because you deserve softness every hour of the day.",
+      "feeling": "Luxurious & Serene",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_12",
+      "mode": "outfit",
+      "label": "School Pinafore Dress",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "school girl",
+        "season": "autumn",
+        "vibe": "playful"
+      },
+      "description": "A pinafore has a certain timeless charm — layered over a cozy knit it becomes autumn's most adorable outfit. Practical, sweet, and full of personality.",
+      "feeling": "Charming & Full of Character",
+      "owner": "her"
+    },
+    {
+      "id": "outfit_full_13",
+      "mode": "outfit",
+      "label": "Matching Tracksuit",
+      "image": "/images/placeholder.svg",
+      "attributes": {
+        "occasion": "workout",
+        "season": "autumn",
+        "vibe": "sporty"
+      },
+      "description": "A matching set makes everything feel intentional. This tracksuit says you showed up ready — for the workout, the cool-down walk, and whatever comes after.",
+      "feeling": "Ready & Unstoppable",
+      "owner": "her"
+    }
+  ]
+}
