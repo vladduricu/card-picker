@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "id": "top_01",
+      "type": "top",
+      "label": "Silk Button Blouse",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "spring", "vibe": "chic" }
+    },
+    {
+      "id": "top_02",
+      "type": "top",
+      "label": "Oversized White Tee",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "summer", "vibe": "cozy" }
+    },
+    {
+      "id": "top_03",
+      "type": "top",
+      "label": "Floral Crop Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "beach", "season": "summer", "vibe": "playful" }
+    },
+    {
+      "id": "top_04",
+      "type": "top",
+      "label": "Sequin Going-Out Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night out", "season": "autumn", "vibe": "bold" }
+    },
+    {
+      "id": "top_05",
+      "type": "top",
+      "label": "Cozy Knit Sweater",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night sleep", "season": "winter", "vibe": "cozy" }
+    },
+    {
+      "id": "top_06",
+      "type": "top",
+      "label": "Blazer Crop Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "autumn", "vibe": "bold" }
+    },
+    {
+      "id": "top_07",
+      "type": "top",
+      "label": "Ruffled Chiffon Blouse",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "date night", "season": "spring", "vibe": "elegant" }
+    },
+    {
+      "id": "top_08",
+      "type": "top",
+      "label": "Striped Sailor Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "spring", "vibe": "playful" }
+    },
+    {
+      "id": "top_09",
+      "type": "top",
+      "label": "Sports Bra",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "workout", "season": "summer", "vibe": "sporty" }
+    },
+    {
+      "id": "top_10",
+      "type": "top",
+      "label": "Velvet Off-Shoulder Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night out", "season": "winter", "vibe": "elegant" }
+    },
+    {
+      "id": "top_11",
+      "type": "top",
+      "label": "Plaid Flannel Shirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "school girl", "season": "autumn", "vibe": "cozy" }
+    },
+    {
+      "id": "top_12",
+      "type": "top",
+      "label": "Lace Corset Top",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "date night", "season": "summer", "vibe": "bold" }
+    },
+    {
+      "id": "top_13",
+      "type": "top",
+      "label": "Thermal Long Sleeve",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night sleep", "season": "winter", "vibe": "cozy" }
+    },
+    {
+      "id": "top_14",
+      "type": "top",
+      "label": "Cropped Hoodie",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "workout", "season": "autumn", "vibe": "sporty" }
+    },
+    {
+      "id": "top_15",
+      "type": "top",
+      "label": "Classic White Oxford",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "school girl", "season": "spring", "vibe": "chic" }
+    },
+    {
+      "id": "bottom_01",
+      "type": "bottom",
+      "label": "Tailored Pencil Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "autumn", "vibe": "chic" }
+    },
+    {
+      "id": "bottom_02",
+      "type": "bottom",
+      "label": "Pleated Mini Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "school girl", "season": "spring", "vibe": "playful" }
+    },
+    {
+      "id": "bottom_03",
+      "type": "bottom",
+      "label": "Linen Wide-Leg Pants",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "summer", "vibe": "cozy" }
+    },
+    {
+      "id": "bottom_04",
+      "type": "bottom",
+      "label": "Satin Midi Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "date night", "season": "spring", "vibe": "elegant" }
+    },
+    {
+      "id": "bottom_05",
+      "type": "bottom",
+      "label": "High-Waist Yoga Leggings",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "workout", "season": "autumn", "vibe": "sporty" }
+    },
+    {
+      "id": "bottom_06",
+      "type": "bottom",
+      "label": "Denim Cut-Off Shorts",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "beach", "season": "summer", "vibe": "playful" }
+    },
+    {
+      "id": "bottom_07",
+      "type": "bottom",
+      "label": "Cozy Flannel PJ Pants",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night sleep", "season": "winter", "vibe": "cozy" }
+    },
+    {
+      "id": "bottom_08",
+      "type": "bottom",
+      "label": "Leather Mini Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night out", "season": "autumn", "vibe": "bold" }
+    },
+    {
+      "id": "bottom_09",
+      "type": "bottom",
+      "label": "Checked Trousers",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "winter", "vibe": "chic" }
+    },
+    {
+      "id": "bottom_10",
+      "type": "bottom",
+      "label": "Tulle Maxi Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "date night", "season": "autumn", "vibe": "elegant" }
+    },
+    {
+      "id": "bottom_11",
+      "type": "bottom",
+      "label": "Knit Midi Skirt",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "winter", "vibe": "cozy" }
+    },
+    {
+      "id": "bottom_12",
+      "type": "bottom",
+      "label": "Bike Shorts",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "workout", "season": "summer", "vibe": "sporty" }
+    },
+    {
+      "id": "shoes_01",
+      "type": "shoes",
+      "label": "Black Block Heels",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "autumn", "vibe": "chic" }
+    },
+    {
+      "id": "shoes_02",
+      "type": "shoes",
+      "label": "White Sneakers",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "summer", "vibe": "sporty" }
+    },
+    {
+      "id": "shoes_03",
+      "type": "shoes",
+      "label": "Strappy Heeled Sandals",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night out", "season": "summer", "vibe": "bold" }
+    },
+    {
+      "id": "shoes_04",
+      "type": "shoes",
+      "label": "Fluffy Slippers",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night sleep", "season": "winter", "vibe": "cozy" }
+    },
+    {
+      "id": "shoes_05",
+      "type": "shoes",
+      "label": "Mary Jane Flats",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "school girl", "season": "spring", "vibe": "playful" }
+    },
+    {
+      "id": "shoes_06",
+      "type": "shoes",
+      "label": "Running Trainers",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "workout", "season": "summer", "vibe": "sporty" }
+    },
+    {
+      "id": "shoes_07",
+      "type": "shoes",
+      "label": "Satin Mule Heels",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "date night", "season": "spring", "vibe": "elegant" }
+    },
+    {
+      "id": "shoes_08",
+      "type": "shoes",
+      "label": "Pointed Stilettos",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "night out", "season": "autumn", "vibe": "bold" }
+    },
+    {
+      "id": "shoes_09",
+      "type": "shoes",
+      "label": "Ankle Boots",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "casual", "season": "autumn", "vibe": "chic" }
+    },
+    {
+      "id": "shoes_10",
+      "type": "shoes",
+      "label": "Platform Sandals",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "beach", "season": "summer", "vibe": "playful" }
+    },
+    {
+      "id": "shoes_11",
+      "type": "shoes",
+      "label": "Knee-High Boots",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "office", "season": "winter", "vibe": "bold" }
+    },
+    {
+      "id": "shoes_12",
+      "type": "shoes",
+      "label": "Ballet Flats",
+      "image": "/images/placeholder.svg",
+      "attributes": { "occasion": "school girl", "season": "autumn", "vibe": "chic" }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "attributes": [
+    {
+      "key": "occasion",
+      "label": "Occasion",
+      "values": [
+        "office",
+        "school girl",
+        "night out",
+        "night sleep",
+        "casual",
+        "date night",
+        "beach",
+        "workout"
+      ],
+      "labels": [
+        "Office",
+        "School Girl",
+        "Night Out",
+        "Night Sleep",
+        "Casual",
+        "Date Night",
+        "Beach",
+        "Workout"
+      ]
+    },
+    {
+      "key": "season",
+      "label": "Season",
+      "values": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "labels": [
+        "Spring 🌸",
+        "Summer ☀️",
+        "Autumn 🍂",
+        "Winter ❄️"
+      ]
+    },
+    {
+      "key": "vibe",
+      "label": "Vibe",
+      "values": [
+        "chic",
+        "cozy",
+        "playful",
+        "bold",
+        "elegant",
+        "sporty"
+      ],
+      "labels": [
+        "Chic ✨",
+        "Cozy 🧸",
+        "Playful 🎀",
+        "Bold 🔥",
+        "Elegant 💎",
+        "Sporty 💪"
+      ]
+    },
+    {
+      "key": "style",
+      "label": "Style",
+      "values": [
+        "feminine",
+        "masculine"
+      ],
+      "labels": [
+        "Feminine ✨",
+        "Masculine 💫"
+      ]
+    }
+  ]
+}
